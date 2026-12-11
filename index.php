@@ -31,7 +31,7 @@ $flags = JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_AMP | JSON_HEX_QUOT | JSON_UNES
 include 'header.php';
 ?>
 
-<h1>Data Mahasiswa - Ubuntu Server</h1>
+<h1>Data Mahasiswa</h1>
 
 <?php if ($sukses): ?><p class="sukses"><?= htmlspecialchars($sukses) ?></p><?php endif; ?>
 <?php if ($galat): ?><p class="error"><?= htmlspecialchars($galat) ?></p><?php endif; ?>
