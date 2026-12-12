@@ -101,17 +101,21 @@ include 'header.php';
                 <p class="error" id="modal-error" hidden></p>
                 <div class="form-grid">
                     <div class="field">
-                        <label>NIM</label>
-                        <input type="text" name="nim" placeholder="contoh: 2405010005" required>
+                        <label>NIM <span style="color:#dc2626">*</span></label>
+                        <input type="text" name="nim" placeholder="contoh: 2405010005" required
+                               maxlength="20" inputmode="numeric" pattern="[0-9]{5,20}"
+                               title="NIM berupa angka, 5 sampai 20 digit">
                         <small class="hint" id="hint-nim" hidden>NIM tidak bisa diubah karena dipakai di tabel KRS.</small>
                     </div>
                     <div class="field">
-                        <label>Nama</label>
-                        <input type="text" name="nama" placeholder="Nama lengkap" required>
+                        <label>Nama <span style="color:#dc2626">*</span></label>
+                        <input type="text" name="nama" placeholder="Nama lengkap" required maxlength="100">
                     </div>
                     <div class="field">
-                        <label>Angkatan</label>
-                        <input type="text" name="angkatan" placeholder="contoh: 2024">
+                        <label>Angkatan <span style="color:#dc2626">*</span></label>
+                        <input type="text" name="angkatan" placeholder="contoh: 2024" required
+                               maxlength="4" inputmode="numeric" pattern="[0-9]{4}"
+                               title="Angkatan 4 digit angka, contoh: 2024">
                     </div>
                     <div class="field">
                         <label>Email</label>
@@ -129,9 +133,12 @@ include 'header.php';
                     </div>
                     <div class="field">
                         <label>No. Telepon</label>
-                        <input type="text" name="no_telepon" placeholder="contoh: 08123456789">
+                        <input type="text" name="no_telepon" placeholder="contoh: 08123456789"
+                               inputmode="tel" pattern="[0-9+]{8,15}"
+                               title="Angka saja, 8 sampai 15 digit">
                     </div>
                 </div>
+                <small class="hint" style="margin-top:14px">* wajib diisi</small>
             </div>
             <div class="modal-footer">
                 <button type="button" class="btn btn-batal" onclick="tutupModal()">Batal</button>
